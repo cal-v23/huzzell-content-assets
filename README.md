@@ -1,0 +1,1 @@
+# huzzell-content-assets
